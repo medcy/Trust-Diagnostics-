@@ -298,23 +298,6 @@
             <div class="service-card-top">
               <div class="service-duotone" aria-hidden="true">
                 <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="56" height="56" rx="14" fill="#ECFDF5" />
-                  <rect x="15" y="13" width="26" height="31" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="2" />
-                  <rect x="22" y="10" width="12" height="6" rx="2" fill="#BBF7D0" stroke="#15803D" stroke-width="1.8" />
-                  <path d="M19 28H23L25.5 22L29.5 34L32 28H37" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M21 38H35" stroke="#86EFAC" stroke-width="2" stroke-linecap="round" />
-                </svg>
-              </div>
-              <span class="dept-num">DEPT 04</span>
-            </div>
-            <h3>Preventive Health Packages</h3>
-            <p>Curated Full Body, Diabetic, Cardiac, Senior Citizen, and Women’s Wellness checkup bundles combining Biochemistry, Hematology, and Pathology.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-card-top">
-              <div class="service-duotone" aria-hidden="true">
-                <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <rect width="56" height="56" rx="14" fill="#EFF6FF" />
                   <rect x="13" y="20" width="30" height="22" rx="4" fill="#DBEAFE" stroke="#1E3A8A" stroke-width="2" />
                   <path d="M22 20V16C22 14.8954 22.8954 14 24 14H32C33.1046 14 34 14.8954 34 16V20" stroke="#1E3A8A" stroke-width="2" />
@@ -322,7 +305,7 @@
                   <rect x="22" y="29" width="12" height="4" rx="1" fill="#1E40AF" />
                 </svg>
               </div>
-              <span class="dept-num">DEPT 05</span>
+              <span class="dept-num">DEPT 04</span>
             </div>
             <h3>Home Sample Collection</h3>
             <p>Safe, hygienic, and punctual doorstep sample collection across Srirampuram and Bhimavaram with digital report delivery.</p>
@@ -335,10 +318,10 @@
     <section class="section section-alt" id="tests">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Tests &amp; Health Packages</span>
-          <h2 class="section-title">Find Your Diagnostic Test</h2>
+          <span class="section-kicker">Book Diagnostic Services</span>
+          <h2 class="section-title">Tests &amp; Specialised Panels</h2>
           <p class="section-subtitle">
-            Search individual lab investigations or preventive health checkup packages. Click any test to book or inquire.
+            Browse our laboratory departments, specialised test panels, and home collection service. Click any service to book an appointment.
           </p>
         </div>
 
@@ -348,15 +331,14 @@
               <circle cx="11" cy="11" r="8" />
               <path stroke-linecap="round" d="M21 21l-4.35-4.35" />
             </svg>
-            <input type="search" id="test-search" placeholder="Search tests (e.g., Thyroid, CBC, Urine Routine, Lipid, Full Body)..." aria-label="Search diagnostic tests" />
+            <input type="search" id="test-search" placeholder="Search services (e.g., Biochemistry, Fever Panel, Thyroid, Fertility)..." aria-label="Search diagnostic services" />
           </div>
 
-          <div class="filter-tabs" role="tablist" aria-label="Test categories">
+          <div class="filter-tabs" role="tablist" aria-label="Service categories">
             <button type="button" class="filter-tab active" data-category="all" role="tab" aria-selected="true">All</button>
-            <button type="button" class="filter-tab" data-category="biochemistry" role="tab" aria-selected="false">Biochemistry</button>
-            <button type="button" class="filter-tab" data-category="hematology" role="tab" aria-selected="false">Hematology</button>
-            <button type="button" class="filter-tab" data-category="pathology" role="tab" aria-selected="false">Clinical Pathology</button>
-            <button type="button" class="filter-tab" data-category="packages" role="tab" aria-selected="false">Health Packages</button>
+            <button type="button" class="filter-tab" data-category="departments" role="tab" aria-selected="false">Laboratory Departments</button>
+            <button type="button" class="filter-tab" data-category="panels" role="tab" aria-selected="false">Specialised Test Panels</button>
+            <button type="button" class="filter-tab" data-category="home" role="tab" aria-selected="false">Home Services</button>
           </div>
         </div>
 
@@ -501,8 +483,34 @@
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label for="inline-test">Test / Package</label>
-                <input type="text" id="inline-test" name="test" placeholder="e.g. Full Body Checkup, Thyroid, CBC" />
+                <label for="inline-test">Select Service / Test Panel *</label>
+                <select id="inline-test" name="test" required>
+                  <optgroup label="Laboratory Departments">
+                    <option value="Clinical Pathology">Clinical Pathology</option>
+                    <option value="Biochemistry">Biochemistry</option>
+                    <option value="Haematology">Haematology</option>
+                    <option value="Microbiology">Microbiology</option>
+                    <option value="Serology &amp; Immunology">Serology &amp; Immunology</option>
+                    <option value="Histopathology">Histopathology</option>
+                    <option value="Molecular Diagnostics">Molecular Diagnostics</option>
+                    <option value="Hormone &amp; Thyroid Tests">Hormone &amp; Thyroid Tests</option>
+                  </optgroup>
+                  <optgroup label="Specialised Test Panels">
+                    <option value="Fever Panel Tests">Fever Panel Tests</option>
+                    <option value="Diabetes Tests">Diabetes Tests</option>
+                    <option value="Vitamin &amp; Mineral Tests">Vitamin &amp; Mineral Tests</option>
+                    <option value="Heart &amp; Cardiac Tests">Heart &amp; Cardiac Tests</option>
+                    <option value="Cancer Screening &amp; Tumour Markers">Cancer Screening &amp; Tumour Markers</option>
+                    <option value="Allergy Tests">Allergy Tests</option>
+                    <option value="Coagulation &amp; Clotting Tests">Coagulation &amp; Clotting Tests</option>
+                    <option value="Pregnancy &amp; Antenatal Tests">Pregnancy &amp; Antenatal Tests</option>
+                    <option value="Fertility Tests">Fertility Tests</option>
+                  </optgroup>
+                  <optgroup label="Home Services">
+                    <option value="Home Sample Collection" selected>Home Sample Collection</option>
+                  </optgroup>
+                  <option value="Other / Custom Test">Other / Custom Test</option>
+                </select>
               </div>
               <div class="form-group">
                 <label for="inline-slot">Preferred Slot</label>
@@ -658,8 +666,34 @@
       </div>
       <form id="modal-booking-form" class="booking-form">
         <div class="form-group">
-          <label for="modal-test">Selected Test / Package</label>
-          <input type="text" id="modal-test" name="test" required />
+          <label for="modal-test">Selected Service / Test Panel *</label>
+          <select id="modal-test" name="test" required>
+            <optgroup label="Laboratory Departments">
+              <option value="Clinical Pathology">Clinical Pathology</option>
+              <option value="Biochemistry">Biochemistry</option>
+              <option value="Haematology">Haematology</option>
+              <option value="Microbiology">Microbiology</option>
+              <option value="Serology &amp; Immunology">Serology &amp; Immunology</option>
+              <option value="Histopathology">Histopathology</option>
+              <option value="Molecular Diagnostics">Molecular Diagnostics</option>
+              <option value="Hormone &amp; Thyroid Tests">Hormone &amp; Thyroid Tests</option>
+            </optgroup>
+            <optgroup label="Specialised Test Panels">
+              <option value="Fever Panel Tests">Fever Panel Tests</option>
+              <option value="Diabetes Tests">Diabetes Tests</option>
+              <option value="Vitamin &amp; Mineral Tests">Vitamin &amp; Mineral Tests</option>
+              <option value="Heart &amp; Cardiac Tests">Heart &amp; Cardiac Tests</option>
+              <option value="Cancer Screening &amp; Tumour Markers">Cancer Screening &amp; Tumour Markers</option>
+              <option value="Allergy Tests">Allergy Tests</option>
+              <option value="Coagulation &amp; Clotting Tests">Coagulation &amp; Clotting Tests</option>
+              <option value="Pregnancy &amp; Antenatal Tests">Pregnancy &amp; Antenatal Tests</option>
+              <option value="Fertility Tests">Fertility Tests</option>
+            </optgroup>
+            <optgroup label="Home Services">
+              <option value="Home Sample Collection">Home Sample Collection</option>
+            </optgroup>
+            <option value="Other / Custom Test">Other / Custom Test</option>
+          </select>
         </div>
         <div class="form-group">
           <label for="modal-name">Patient Name *</label>

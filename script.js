@@ -1,115 +1,152 @@
 const TESTS_DATA = [
+  // Laboratory Departments (8)
   {
-    name: "Complete Blood Count (CBC)",
-    category: "hematology",
-    categoryLabel: "Hematology",
-    description: "Evaluates red blood cells, white blood cells, hemoglobin, and platelets.",
+    name: "Clinical Pathology",
+    category: "departments",
+    categoryLabel: "Laboratory Department",
+    description: "Complete Urine Examination (CUE), Stool Routine & Occult Blood, Semen Analysis, and body fluid microscopy.",
+    sample: "Urine / Stool / Fluid",
+    tat: "Same Day"
+  },
+  {
+    name: "Biochemistry",
+    category: "departments",
+    categoryLabel: "Laboratory Department",
+    description: "LFT, KFT, Lipid Profile, Blood Sugar, Electrolytes, Calcium, Uric Acid, and metabolic enzyme assays.",
+    sample: "Serum / Plasma",
+    tat: "Same Day"
+  },
+  {
+    name: "Haematology",
+    category: "departments",
+    categoryLabel: "Laboratory Department",
+    description: "Complete Blood Count (CBC), Hemoglobin, ESR, Blood Grouping & Rh Typing, and Peripheral Smear.",
     sample: "Blood (EDTA)",
     tat: "Same Day"
   },
   {
-    name: "Thyroid Profile (T3, T4, TSH)",
-    category: "biochemistry",
-    categoryLabel: "Biochemistry",
-    description: "Measures thyroid gland function to screen for hypothyroidism or hyperthyroidism.",
+    name: "Microbiology",
+    category: "departments",
+    categoryLabel: "Laboratory Department",
+    description: "Urine, Blood, Sputum, and Swab Culture & Antibiotic Sensitivity testing.",
+    sample: "Culture / Swab",
+    tat: "48–72 Hours"
+  },
+  {
+    name: "Serology & Immunology",
+    category: "departments",
+    categoryLabel: "Laboratory Department",
+    description: "CRP, ASO, RA Factor, Viral Markers (HIV, HBsAg, HCV), Widal, and autoimmune screening.",
     sample: "Serum",
     tat: "Same Day"
   },
   {
-    name: "HbA1c & Blood Glucose (Fasting / PP)",
-    category: "biochemistry",
-    categoryLabel: "Biochemistry",
-    description: "3-month average blood sugar control along with fasting and post-meal glucose.",
+    name: "Histopathology",
+    category: "departments",
+    categoryLabel: "Laboratory Department",
+    description: "Biopsy tissue processing, FNAC, Pap Smear, and cellular pathology reporting.",
+    sample: "Tissue / Smear",
+    tat: "3–5 Days"
+  },
+  {
+    name: "Molecular Diagnostics",
+    category: "departments",
+    categoryLabel: "Laboratory Department",
+    description: "PCR-based infectious disease and viral load testing with high analytical sensitivity.",
+    sample: "Blood / Swab",
+    tat: "24–48 Hours"
+  },
+  {
+    name: "Hormone & Thyroid Tests",
+    category: "departments",
+    categoryLabel: "Laboratory Department",
+    description: "T3, T4, TSH, Free T3/T4, Prolactin, Cortisol, and endocrine hormone assays.",
+    sample: "Serum",
+    tat: "Same Day"
+  },
+
+  // Specialised Test Panels (9)
+  {
+    name: "Fever Panel Tests",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "Comprehensive screening for Dengue (NS1/IgG/IgM), Malaria, Typhoid, and CBC.",
     sample: "Blood",
     tat: "Same Day"
   },
   {
-    name: "Lipid Profile",
-    category: "biochemistry",
-    categoryLabel: "Biochemistry",
-    description: "Total Cholesterol, Triglycerides, HDL, LDL, and VLDL for cardiac risk assessment.",
-    sample: "Serum (Fasting)",
+    name: "Diabetes Tests",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "Fasting & Post-Prandial Blood Sugar, HbA1c (3-month average), and Urine Microalbumin.",
+    sample: "Blood & Urine",
     tat: "Same Day"
   },
   {
-    name: "Liver Function Test (LFT)",
-    category: "biochemistry",
-    categoryLabel: "Biochemistry",
-    description: "Bilirubin, SGOT, SGPT, Alkaline Phosphatase, and Serum Proteins.",
+    name: "Vitamin & Mineral Tests",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "Vitamin D (25-OH), Vitamin B12, Serum Iron, Ferritin, Calcium, and Phosphorus.",
+    sample: "Serum",
+    tat: "Same Day / 24h"
+  },
+  {
+    name: "Heart & Cardiac Tests",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "Lipid Profile, hs-CRP, Troponin-I, CPK-MB, and Homocysteine cardiac risk markers.",
     sample: "Serum",
     tat: "Same Day"
   },
   {
-    name: "Kidney Function Test (KFT / RFT)",
-    category: "biochemistry",
-    categoryLabel: "Biochemistry",
-    description: "Urea, Creatinine, Uric Acid, and Electrolytes to assess renal health.",
+    name: "Cancer Screening & Tumour Markers",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "PSA, CA-125, CEA, AFP, and CA 19-9 tumour marker screening.",
     sample: "Serum",
-    tat: "Same Day"
+    tat: "24–48 Hours"
   },
   {
-    name: "ESR & Blood Grouping (ABO / Rh)",
-    category: "hematology",
-    categoryLabel: "Hematology",
-    description: "Erythrocyte Sedimentation Rate for inflammation screening and blood group typing.",
-    sample: "Blood (EDTA)",
-    tat: "Same Day"
+    name: "Allergy Tests",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "Total IgE and specific food, dust, pollen, and respiratory allergy panels.",
+    sample: "Serum",
+    tat: "24–48 Hours"
   },
   {
-    name: "Coagulation Profile (PT / INR, APTT)",
-    category: "hematology",
-    categoryLabel: "Hematology",
-    description: "Evaluates blood clotting function prior to procedures or for anticoagulant monitoring.",
+    name: "Coagulation & Clotting Tests",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "PT / INR, APTT, Bleeding Time, Clotting Time, and D-Dimer.",
     sample: "Citrated Plasma",
     tat: "Same Day"
   },
   {
-    name: "Complete Urine Examination (CUE)",
-    category: "pathology",
-    categoryLabel: "Clinical Pathology",
-    description: "Physical, chemical (albumin, sugar, ketones), and microscopic urine sediment analysis.",
-    sample: "Urine",
-    tat: "Same Day"
-  },
-  {
-    name: "Stool Routine & Occult Blood",
-    category: "pathology",
-    categoryLabel: "Clinical Pathology",
-    description: "Screens for gastrointestinal infections, parasites, and occult blood loss.",
-    sample: "Stool",
-    tat: "Same Day"
-  },
-  {
-    name: "Semen Analysis",
-    category: "pathology",
-    categoryLabel: "Clinical Pathology",
-    description: "Detailed count, motility, and morphology evaluation under Clinical Pathology.",
-    sample: "Semen",
-    tat: "Same Day"
-  },
-  {
-    name: "Trust Master Full Body Health Checkup",
-    category: "packages",
-    categoryLabel: "Health Package",
-    description: "Includes CBC, Blood Sugar, HbA1c, Lipid Profile, LFT, KFT, Thyroid (TSH), and Urine Routine.",
+    name: "Pregnancy & Antenatal Tests",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "Beta-hCG, Antenatal Profile (ANC), Blood Group, Double/Triple Marker, and OGTT.",
     sample: "Blood & Urine",
-    tat: "Same Day"
+    tat: "Same Day / 24h"
   },
   {
-    name: "Diabetic & Cardiac Care Package",
-    category: "packages",
-    categoryLabel: "Health Package",
-    description: "Fasting Sugar, HbA1c, Lipid Profile, KFT, Microalbumin, and Electrolytes.",
-    sample: "Blood & Urine",
-    tat: "Same Day"
+    name: "Fertility Tests",
+    category: "panels",
+    categoryLabel: "Specialised Test Panel",
+    description: "AMH, FSH, LH, Prolactin, Testosterone, Estradiol, and Semen Analysis.",
+    sample: "Serum / Semen",
+    tat: "Same Day / 24h"
   },
+
+  // Home Services (1)
   {
-    name: "Vitamin D (25-OH) & Vitamin B12",
-    category: "biochemistry",
-    categoryLabel: "Biochemistry",
-    description: "Screens for bone health, fatigue, and nerve-related vitamin deficiencies.",
-    sample: "Serum",
-    tat: "24 Hours"
+    name: "Home Sample Collection",
+    category: "home",
+    categoryLabel: "Home Service",
+    description: "Hygienic doorstep blood and urine sample pickup across Srirampuram & Bhimavaram.",
+    sample: "Doorstep Visit",
+    tat: "As Scheduled"
   }
 ];
 
@@ -153,7 +190,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function openBookingModal(testName) {
     if (!modal || !modalTestInput) return;
-    modalTestInput.value = testName || "Diagnostic Test / Consultation";
+    const hasOption = Array.from(modalTestInput.options).some((opt) => opt.value === testName);
+    modalTestInput.value = hasOption ? testName : "Other / Custom Test";
     modal.hidden = false;
     document.body.style.overflow = "hidden";
     const nameField = document.getElementById("modal-name");
