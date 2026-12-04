@@ -48,44 +48,44 @@ const TESTS_DATA = [
     tat: "Same Day"
   },
   {
-    name: "Urine / Blood Culture & Sensitivity",
-    category: "microbiology",
-    categoryLabel: "Microbiology",
-    description: "Identifies bacterial infections and determines the most effective antibiotic.",
-    sample: "Urine / Blood",
-    tat: "48–72 Hours"
-  },
-  {
-    name: "Complete Fever Panel",
-    category: "microbiology",
-    categoryLabel: "Microbiology",
-    description: "Screening for Dengue (NS1/IgG/IgM), Malaria, Typhoid (Widal), and CBC.",
-    sample: "Blood",
+    name: "ESR & Blood Grouping (ABO / Rh)",
+    category: "hematology",
+    categoryLabel: "Hematology",
+    description: "Erythrocyte Sedimentation Rate for inflammation screening and blood group typing.",
+    sample: "Blood (EDTA)",
     tat: "Same Day"
   },
   {
-    name: "Semen Analysis & Sperm Preparation",
-    category: "art",
-    categoryLabel: "ART & Fertility",
-    description: "Detailed motility, morphology, count analysis, and ART sperm washing protocols.",
+    name: "Coagulation Profile (PT / INR, APTT)",
+    category: "hematology",
+    categoryLabel: "Hematology",
+    description: "Evaluates blood clotting function prior to procedures or for anticoagulant monitoring.",
+    sample: "Citrated Plasma",
+    tat: "Same Day"
+  },
+  {
+    name: "Complete Urine Examination (CUE)",
+    category: "pathology",
+    categoryLabel: "Clinical Pathology",
+    description: "Physical, chemical (albumin, sugar, ketones), and microscopic urine sediment analysis.",
+    sample: "Urine",
+    tat: "Same Day"
+  },
+  {
+    name: "Stool Routine & Occult Blood",
+    category: "pathology",
+    categoryLabel: "Clinical Pathology",
+    description: "Screens for gastrointestinal infections, parasites, and occult blood loss.",
+    sample: "Stool",
+    tat: "Same Day"
+  },
+  {
+    name: "Semen Analysis",
+    category: "pathology",
+    categoryLabel: "Clinical Pathology",
+    description: "Detailed count, motility, and morphology evaluation under Clinical Pathology.",
     sample: "Semen",
     tat: "Same Day"
-  },
-  {
-    name: "Fertility Hormone Panel (AMH, FSH, LH, Prolactin)",
-    category: "art",
-    categoryLabel: "ART & Fertility",
-    description: "Comprehensive reproductive hormone evaluation supporting ART & fertility care.",
-    sample: "Serum",
-    tat: "Same Day / 24h"
-  },
-  {
-    name: "Cryopreservation & Freezing Protocol Support",
-    category: "art",
-    categoryLabel: "ART & Fertility",
-    description: "Specialized freezing protocol support overseen by trained ART personnel.",
-    sample: "Consultation",
-    tat: "By Appointment"
   },
   {
     name: "Trust Master Full Body Health Checkup",
