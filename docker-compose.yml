@@ -1,0 +1,15 @@
+services:
+  trust-diagnostics:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: trust-diagnostics-app
+    ports:
+      - "8089:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s

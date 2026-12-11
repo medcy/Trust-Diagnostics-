@@ -1,0 +1,13 @@
+.git
+.gitignore
+.DS_Store
+*.log
+HANDOFF.md
+google-apps-script.gs
+package-lock.json
+package.json
+node_modules
+Dockerfile
+docker-compose.yml
+.dockerignore
+README.md
